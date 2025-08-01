@@ -1,0 +1,6 @@
+﻿  bank.cpp
+C:\Users\mohamed ahmed\source\repos\bank\bank.cpp(30,23): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\mohamed ahmed\source\repos\bank\bank.cpp(576,11): warning C4566: character represented by universal-character-name '\u274C' cannot be represented in the current code page (1256)
+C:\Users\mohamed ahmed\source\repos\bank\bank.cpp(648,12): warning C4566: character represented by universal-character-name '\u274C' cannot be represented in the current code page (1256)
+C:\Users\mohamed ahmed\source\repos\bank\bank.cpp(523,1): warning C4715: 'WithDraw': not all control paths return a value
+  bank.vcxproj -> C:\Users\mohamed ahmed\source\repos\bank\x64\Debug\bank.exe
